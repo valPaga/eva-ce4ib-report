@@ -1,0 +1,175 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="880" font-family="Cambria, Times New Roman, serif" font-size="17">
+<rect width="100%" height="100%" fill="white"/>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto"><path d="M0,1 L10,5 L0,9 z" fill="black"/></marker></defs>
+<line x1="28" y1="150" x2="60" y2="150" stroke="#d62828" stroke-width="1.5"/><circle cx="60" cy="150" r="17" fill="white" stroke="#d62828" stroke-width="2"/><text x="60" y="156" text-anchor="middle" font-family="Arial" font-weight="bold">- +</text><text x="60" y="192" text-anchor="middle" font-style="italic">T_o</text>
+<g transform="rotate(90 28 150)"><line x1="19" y1="150" x2="37" y2="150" stroke="#d62828" stroke-width="2"/><line x1="20" y1="150" x2="16" y2="155" stroke="#d62828"/><line x1="26" y1="150" x2="22" y2="155" stroke="#d62828"/><line x1="32" y1="150" x2="28" y2="155" stroke="#d62828"/><line x1="38" y1="150" x2="34" y2="155" stroke="#d62828"/></g>
+<line x1="77" y1="150" x2="190" y2="150" stroke="#d62828" stroke-width="1.5"/>
+<rect x="113.5" y="144.0" width="40" height="12" fill="white" stroke="#d62828" stroke-width="2" transform="rotate(0.0 133.5 150.0)"/>
+<line x1="115.5" y1="166.0" x2="151.5" y2="166.0" stroke="black" stroke-width="1.5" marker-end="url(#a)"/>
+<text x="133.5" y="190.0" text-anchor="middle">0</text>
+<line x1="190" y1="150" x2="290" y2="150" stroke="#d62828" stroke-width="1.5"/>
+<rect x="220.0" y="144.0" width="40" height="12" fill="white" stroke="#d62828" stroke-width="2" transform="rotate(0.0 240.0 150.0)"/>
+<line x1="222.0" y1="166.0" x2="258.0" y2="166.0" stroke="black" stroke-width="1.5" marker-end="url(#a)"/>
+<text x="240.0" y="190.0" text-anchor="middle">1</text>
+<line x1="290" y1="150" x2="390" y2="150" stroke="#d62828" stroke-width="1.5"/>
+<rect x="320.0" y="144.0" width="40" height="12" fill="white" stroke="#d62828" stroke-width="2" transform="rotate(0.0 340.0 150.0)"/>
+<line x1="322.0" y1="166.0" x2="358.0" y2="166.0" stroke="black" stroke-width="1.5" marker-end="url(#a)"/>
+<text x="340.0" y="190.0" text-anchor="middle">2</text>
+<line x1="390" y1="150" x2="490" y2="150" stroke="#d62828" stroke-width="1.5"/>
+<rect x="420.0" y="144.0" width="40" height="12" fill="white" stroke="#d62828" stroke-width="2" transform="rotate(0.0 440.0 150.0)"/>
+<line x1="422.0" y1="166.0" x2="458.0" y2="166.0" stroke="black" stroke-width="1.5" marker-end="url(#a)"/>
+<text x="440.0" y="190.0" text-anchor="middle">3</text>
+<line x1="490" y1="150" x2="590" y2="150" stroke="#d62828" stroke-width="1.5"/>
+<rect x="520.0" y="144.0" width="40" height="12" fill="white" stroke="#d62828" stroke-width="2" transform="rotate(0.0 540.0 150.0)"/>
+<line x1="522.0" y1="166.0" x2="558.0" y2="166.0" stroke="black" stroke-width="1.5" marker-end="url(#a)"/>
+<text x="540.0" y="190.0" text-anchor="middle">4</text>
+<line x1="290" y1="150" x2="290" y2="188" stroke="#d62828" stroke-width="1.5"/><rect x="280" y="186" width="20" height="4" fill="#d62828"/><rect x="280" y="194" width="20" height="4" fill="#d62828"/><line x1="290" y1="196" x2="290" y2="222" stroke="#d62828" stroke-width="1.5"/>
+<g transform="rotate(0 290 222)"><line x1="281" y1="222" x2="299" y2="222" stroke="#d62828" stroke-width="2"/><line x1="282" y1="222" x2="278" y2="227" stroke="#d62828"/><line x1="288" y1="222" x2="284" y2="227" stroke="#d62828"/><line x1="294" y1="222" x2="290" y2="227" stroke="#d62828"/><line x1="300" y1="222" x2="296" y2="227" stroke="#d62828"/></g>
+<line x1="490" y1="150" x2="490" y2="188" stroke="#d62828" stroke-width="1.5"/><rect x="480" y="186" width="20" height="4" fill="#d62828"/><rect x="480" y="194" width="20" height="4" fill="#d62828"/><line x1="490" y1="196" x2="490" y2="222" stroke="#d62828" stroke-width="1.5"/>
+<g transform="rotate(0 490 222)"><line x1="481" y1="222" x2="499" y2="222" stroke="#d62828" stroke-width="2"/><line x1="482" y1="222" x2="478" y2="227" stroke="#d62828"/><line x1="488" y1="222" x2="484" y2="227" stroke="#d62828"/><line x1="494" y1="222" x2="490" y2="227" stroke="#d62828"/><line x1="500" y1="222" x2="496" y2="227" stroke="#d62828"/></g>
+<line x1="190" y1="150" x2="190" y2="82" stroke="#e09a00" stroke-width="1.5"/><circle cx="190" cy="112" r="17" fill="#ffeb3b" stroke="#e09a00" stroke-width="2"/><line x1="190" y1="99" x2="190" y2="125" stroke="black" stroke-width="1.5" marker-end="url(#a)"/><text x="212" y="118" font-style="italic">Φo,1</text>
+<g transform="rotate(180 190 82)"><line x1="181" y1="82" x2="199" y2="82" stroke="#e09a00" stroke-width="2"/><line x1="182" y1="82" x2="178" y2="87" stroke="#e09a00"/><line x1="188" y1="82" x2="184" y2="87" stroke="#e09a00"/><line x1="194" y1="82" x2="190" y2="87" stroke="#e09a00"/><line x1="200" y1="82" x2="196" y2="87" stroke="#e09a00"/></g>
+<line x1="590" y1="150" x2="590" y2="82" stroke="#e09a00" stroke-width="1.5"/><circle cx="590" cy="112" r="17" fill="#ffeb3b" stroke="#e09a00" stroke-width="2"/><line x1="590" y1="99" x2="590" y2="125" stroke="black" stroke-width="1.5" marker-end="url(#a)"/><text x="612" y="118" font-style="italic">Φi,1</text>
+<g transform="rotate(180 590 82)"><line x1="581" y1="82" x2="599" y2="82" stroke="#e09a00" stroke-width="2"/><line x1="582" y1="82" x2="578" y2="87" stroke="#e09a00"/><line x1="588" y1="82" x2="584" y2="87" stroke="#e09a00"/><line x1="594" y1="82" x2="590" y2="87" stroke="#e09a00"/><line x1="600" y1="82" x2="596" y2="87" stroke="#e09a00"/></g>
+<line x1="590" y1="150" x2="830" y2="150" stroke="#1f6fb5" stroke-width="1.5"/>
+<rect x="690.0" y="144.0" width="40" height="12" fill="white" stroke="#1f6fb5" stroke-width="2" transform="rotate(0.0 710.0 150.0)"/>
+<line x1="692.0" y1="166.0" x2="728.0" y2="166.0" stroke="black" stroke-width="1.5" marker-end="url(#a)"/>
+<text x="710.0" y="190.0" text-anchor="middle">6</text>
+<line x1="590" y1="150" x2="650" y2="300" stroke="#1f6fb5" stroke-width="1.5"/>
+<rect x="600.0" y="219.0" width="40" height="12" fill="white" stroke="#1f6fb5" stroke-width="2" transform="rotate(68.19859051364818 620.0 225.0)"/>
+<line x1="628.1705948797903" y1="202.34516874239966" x2="641.5406592285381" y2="235.77032961426903" stroke="black" stroke-width="1.5" marker-end="url(#a)"/>
+<text x="651.5682074900989" y="218.37271700396047" text-anchor="middle">5</text>
+<line x1="258" y1="300" x2="290" y2="300" stroke="#3a7d2c" stroke-width="1.5"/><circle cx="290" cy="300" r="17" fill="white" stroke="#3a7d2c" stroke-width="2"/><text x="290" y="306" text-anchor="middle" font-family="Arial" font-weight="bold">- +</text><text x="290" y="342" text-anchor="middle" font-style="italic">T_o</text>
+<g transform="rotate(90 258 300)"><line x1="249" y1="300" x2="267" y2="300" stroke="#3a7d2c" stroke-width="2"/><line x1="250" y1="300" x2="246" y2="305" stroke="#3a7d2c"/><line x1="256" y1="300" x2="252" y2="305" stroke="#3a7d2c"/><line x1="262" y1="300" x2="258" y2="305" stroke="#3a7d2c"/><line x1="268" y1="300" x2="264" y2="305" stroke="#3a7d2c"/></g>
+<line x1="307" y1="300" x2="470" y2="300" stroke="#3a7d2c" stroke-width="1.5"/>
+<rect x="368.5" y="294.0" width="40" height="12" fill="white" stroke="#3a7d2c" stroke-width="2" transform="rotate(0.0 388.5 300.0)"/>
+<line x1="370.5" y1="316.0" x2="406.5" y2="316.0" stroke="black" stroke-width="1.5" marker-end="url(#a)"/>
+<text x="388.5" y="340.0" text-anchor="middle">8</text>
+<line x1="470" y1="300" x2="650" y2="300" stroke="#3a7d2c" stroke-width="1.5"/>
+<rect x="540.0" y="294.0" width="40" height="12" fill="white" stroke="#3a7d2c" stroke-width="2" transform="rotate(0.0 560.0 300.0)"/>
+<line x1="542.0" y1="316.0" x2="578.0" y2="316.0" stroke="black" stroke-width="1.5" marker-end="url(#a)"/>
+<text x="560.0" y="340.0" text-anchor="middle">9</text>
+<line x1="650" y1="300" x2="830" y2="150" stroke="#1f6fb5" stroke-width="1.5"/>
+<rect x="720.0" y="219.0" width="40" height="12" fill="white" stroke="#1f6fb5" stroke-width="2" transform="rotate(-39.80557109226519 740.0 225.0)"/>
+<line x1="715.9290665726156" y1="224.23177872040264" x2="743.5850326381211" y2="201.18514033248135" stroke="black" stroke-width="1.5" marker-end="url(#a)"/>
+<text x="718.2337304114077" y="204.88047649368923" text-anchor="middle">7</text>
+<line x1="470" y1="300" x2="470" y2="338" stroke="#3a7d2c" stroke-width="1.5"/><rect x="460" y="336" width="20" height="4" fill="#3a7d2c"/><rect x="460" y="344" width="20" height="4" fill="#3a7d2c"/><line x1="470" y1="346" x2="470" y2="372" stroke="#3a7d2c" stroke-width="1.5"/>
+<g transform="rotate(0 470 372)"><line x1="461" y1="372" x2="479" y2="372" stroke="#3a7d2c" stroke-width="2"/><line x1="462" y1="372" x2="458" y2="377" stroke="#3a7d2c"/><line x1="468" y1="372" x2="464" y2="377" stroke="#3a7d2c"/><line x1="474" y1="372" x2="470" y2="377" stroke="#3a7d2c"/><line x1="480" y1="372" x2="476" y2="377" stroke="#3a7d2c"/></g>
+<line x1="470" y1="300" x2="470" y2="232" stroke="#e09a00" stroke-width="1.5"/><circle cx="470" cy="262" r="17" fill="#ffeb3b" stroke="#e09a00" stroke-width="2"/><line x1="470" y1="249" x2="470" y2="275" stroke="black" stroke-width="1.5" marker-end="url(#a)"/><text x="492" y="268" font-style="italic">Φa,1</text>
+<g transform="rotate(180 470 232)"><line x1="461" y1="232" x2="479" y2="232" stroke="#e09a00" stroke-width="2"/><line x1="462" y1="232" x2="458" y2="237" stroke="#e09a00"/><line x1="468" y1="232" x2="464" y2="237" stroke="#e09a00"/><line x1="474" y1="232" x2="470" y2="237" stroke="#e09a00"/><line x1="480" y1="232" x2="476" y2="237" stroke="#e09a00"/></g>
+<line x1="588" y1="45" x2="620" y2="45" stroke="#7b3fa0" stroke-width="1.5"/><circle cx="620" cy="45" r="17" fill="white" stroke="#7b3fa0" stroke-width="2"/><text x="620" y="51" text-anchor="middle" font-family="Arial" font-weight="bold">- +</text><text x="620" y="19" text-anchor="middle" font-style="italic">T_o</text>
+<g transform="rotate(90 588 45)"><line x1="579" y1="45" x2="597" y2="45" stroke="#7b3fa0" stroke-width="2"/><line x1="580" y1="45" x2="576" y2="50" stroke="#7b3fa0"/><line x1="586" y1="45" x2="582" y2="50" stroke="#7b3fa0"/><line x1="592" y1="45" x2="588" y2="50" stroke="#7b3fa0"/><line x1="598" y1="45" x2="594" y2="50" stroke="#7b3fa0"/></g>
+<line x1="637" y1="45" x2="830" y2="150" stroke="#7b3fa0" stroke-width="1.5"/>
+<rect x="713.5" y="91.5" width="40" height="12" fill="white" stroke="#7b3fa0" stroke-width="2" transform="rotate(28.548023316346214 733.5 97.5)"/>
+<line x1="710.0421734267052" y1="102.9525565065594" x2="741.665180611659" y2="120.15678321339962" stroke="black" stroke-width="1.5" marker-end="url(#a)"/>
+<text x="717.251563665762" y="133.36617345245645" text-anchor="middle">10</text>
+<line x1="1097" y1="150" x2="1065" y2="150" stroke="#000000" stroke-width="1.5"/><circle cx="1065" cy="150" r="17" fill="white" stroke="#000000" stroke-width="2"/><text x="1065" y="156" text-anchor="middle" font-family="Arial" font-weight="bold">+ -</text><text x="1065" y="192" text-anchor="middle" font-style="italic">T_sp,1</text>
+<g transform="rotate(-90 1097 150)"><line x1="1088" y1="150" x2="1106" y2="150" stroke="#000000" stroke-width="2"/><line x1="1089" y1="150" x2="1085" y2="155" stroke="#000000"/><line x1="1095" y1="150" x2="1091" y2="155" stroke="#000000"/><line x1="1101" y1="150" x2="1097" y2="155" stroke="#000000"/><line x1="1107" y1="150" x2="1103" y2="155" stroke="#000000"/></g>
+<line x1="1048" y1="150" x2="830" y2="150" stroke="#000000" stroke-width="1.5"/>
+<rect x="919.0" y="144.0" width="40" height="12" fill="white" stroke="#000000" stroke-width="2" transform="rotate(180.0 939.0 150.0)"/>
+<line x1="957.0" y1="166.0" x2="921.0" y2="166.0" stroke="black" stroke-width="1.5" marker-end="url(#a)"/>
+<text x="939.0" y="190.0" text-anchor="middle">11</text>
+<text x="860" y="136" font-style="italic">Q̇a,1 in node 6</text>
+<circle cx="190" cy="150" r="3.5" fill="#d62828"/><text x="196" y="140">0</text>
+<circle cx="290" cy="150" r="3.5" fill="#d62828"/><text x="296" y="140">1</text>
+<circle cx="390" cy="150" r="3.5" fill="#d62828"/><text x="396" y="140">2</text>
+<circle cx="490" cy="150" r="3.5" fill="#d62828"/><text x="496" y="140">3</text>
+<circle cx="590" cy="150" r="3.5" fill="#d62828"/><text x="596" y="140">4</text>
+<circle cx="650" cy="300" r="3.5" fill="#1f6fb5"/><text x="656" y="292">5</text>
+<circle cx="470" cy="300" r="3.5" fill="#3a7d2c"/><text x="476" y="292">7</text>
+<circle cx="830" cy="150" r="3.5" fill="#1f6fb5"/><text x="838" y="140">6</text>
+<text x="15" y="25" font-family="Arial" font-size="18" font-weight="bold">Zone 1</text>
+<line x1="28" y1="700" x2="60" y2="700" stroke="#d62828" stroke-width="1.5"/><circle cx="60" cy="700" r="17" fill="white" stroke="#d62828" stroke-width="2"/><text x="60" y="706" text-anchor="middle" font-family="Arial" font-weight="bold">- +</text><text x="60" y="742" text-anchor="middle" font-style="italic">T_o</text>
+<g transform="rotate(90 28 700)"><line x1="19" y1="700" x2="37" y2="700" stroke="#d62828" stroke-width="2"/><line x1="20" y1="700" x2="16" y2="705" stroke="#d62828"/><line x1="26" y1="700" x2="22" y2="705" stroke="#d62828"/><line x1="32" y1="700" x2="28" y2="705" stroke="#d62828"/><line x1="38" y1="700" x2="34" y2="705" stroke="#d62828"/></g>
+<line x1="77" y1="700" x2="190" y2="700" stroke="#d62828" stroke-width="1.5"/>
+<rect x="113.5" y="694.0" width="40" height="12" fill="white" stroke="#d62828" stroke-width="2" transform="rotate(0.0 133.5 700.0)"/>
+<line x1="115.5" y1="716.0" x2="151.5" y2="716.0" stroke="black" stroke-width="1.5" marker-end="url(#a)"/>
+<text x="133.5" y="740.0" text-anchor="middle">12</text>
+<line x1="190" y1="700" x2="290" y2="700" stroke="#d62828" stroke-width="1.5"/>
+<rect x="220.0" y="694.0" width="40" height="12" fill="white" stroke="#d62828" stroke-width="2" transform="rotate(0.0 240.0 700.0)"/>
+<line x1="222.0" y1="716.0" x2="258.0" y2="716.0" stroke="black" stroke-width="1.5" marker-end="url(#a)"/>
+<text x="240.0" y="740.0" text-anchor="middle">13</text>
+<line x1="290" y1="700" x2="390" y2="700" stroke="#d62828" stroke-width="1.5"/>
+<rect x="320.0" y="694.0" width="40" height="12" fill="white" stroke="#d62828" stroke-width="2" transform="rotate(0.0 340.0 700.0)"/>
+<line x1="322.0" y1="716.0" x2="358.0" y2="716.0" stroke="black" stroke-width="1.5" marker-end="url(#a)"/>
+<text x="340.0" y="740.0" text-anchor="middle">14</text>
+<line x1="390" y1="700" x2="490" y2="700" stroke="#d62828" stroke-width="1.5"/>
+<rect x="420.0" y="694.0" width="40" height="12" fill="white" stroke="#d62828" stroke-width="2" transform="rotate(0.0 440.0 700.0)"/>
+<line x1="422.0" y1="716.0" x2="458.0" y2="716.0" stroke="black" stroke-width="1.5" marker-end="url(#a)"/>
+<text x="440.0" y="740.0" text-anchor="middle">15</text>
+<line x1="490" y1="700" x2="590" y2="700" stroke="#d62828" stroke-width="1.5"/>
+<rect x="520.0" y="694.0" width="40" height="12" fill="white" stroke="#d62828" stroke-width="2" transform="rotate(0.0 540.0 700.0)"/>
+<line x1="522.0" y1="716.0" x2="558.0" y2="716.0" stroke="black" stroke-width="1.5" marker-end="url(#a)"/>
+<text x="540.0" y="740.0" text-anchor="middle">16</text>
+<line x1="290" y1="700" x2="290" y2="662" stroke="#d62828" stroke-width="1.5"/><rect x="280" y="660" width="20" height="4" fill="#d62828"/><rect x="280" y="652" width="20" height="4" fill="#d62828"/><line x1="290" y1="654" x2="290" y2="628" stroke="#d62828" stroke-width="1.5"/>
+<g transform="rotate(180 290 628)"><line x1="281" y1="628" x2="299" y2="628" stroke="#d62828" stroke-width="2"/><line x1="282" y1="628" x2="278" y2="633" stroke="#d62828"/><line x1="288" y1="628" x2="284" y2="633" stroke="#d62828"/><line x1="294" y1="628" x2="290" y2="633" stroke="#d62828"/><line x1="300" y1="628" x2="296" y2="633" stroke="#d62828"/></g>
+<line x1="490" y1="700" x2="490" y2="662" stroke="#d62828" stroke-width="1.5"/><rect x="480" y="660" width="20" height="4" fill="#d62828"/><rect x="480" y="652" width="20" height="4" fill="#d62828"/><line x1="490" y1="654" x2="490" y2="628" stroke="#d62828" stroke-width="1.5"/>
+<g transform="rotate(180 490 628)"><line x1="481" y1="628" x2="499" y2="628" stroke="#d62828" stroke-width="2"/><line x1="482" y1="628" x2="478" y2="633" stroke="#d62828"/><line x1="488" y1="628" x2="484" y2="633" stroke="#d62828"/><line x1="494" y1="628" x2="490" y2="633" stroke="#d62828"/><line x1="500" y1="628" x2="496" y2="633" stroke="#d62828"/></g>
+<line x1="190" y1="700" x2="190" y2="768" stroke="#e09a00" stroke-width="1.5"/><circle cx="190" cy="738" r="17" fill="#ffeb3b" stroke="#e09a00" stroke-width="2"/><line x1="190" y1="751" x2="190" y2="725" stroke="black" stroke-width="1.5" marker-end="url(#a)"/><text x="212" y="766" font-style="italic">Φo,2</text>
+<g transform="rotate(0 190 768)"><line x1="181" y1="768" x2="199" y2="768" stroke="#e09a00" stroke-width="2"/><line x1="182" y1="768" x2="178" y2="773" stroke="#e09a00"/><line x1="188" y1="768" x2="184" y2="773" stroke="#e09a00"/><line x1="194" y1="768" x2="190" y2="773" stroke="#e09a00"/><line x1="200" y1="768" x2="196" y2="773" stroke="#e09a00"/></g>
+<line x1="590" y1="700" x2="590" y2="768" stroke="#e09a00" stroke-width="1.5"/><circle cx="590" cy="738" r="17" fill="#ffeb3b" stroke="#e09a00" stroke-width="2"/><line x1="590" y1="751" x2="590" y2="725" stroke="black" stroke-width="1.5" marker-end="url(#a)"/><text x="612" y="766" font-style="italic">Φi,2</text>
+<g transform="rotate(0 590 768)"><line x1="581" y1="768" x2="599" y2="768" stroke="#e09a00" stroke-width="2"/><line x1="582" y1="768" x2="578" y2="773" stroke="#e09a00"/><line x1="588" y1="768" x2="584" y2="773" stroke="#e09a00"/><line x1="594" y1="768" x2="590" y2="773" stroke="#e09a00"/><line x1="600" y1="768" x2="596" y2="773" stroke="#e09a00"/></g>
+<line x1="590" y1="700" x2="830" y2="700" stroke="#1f6fb5" stroke-width="1.5"/>
+<rect x="690.0" y="694.0" width="40" height="12" fill="white" stroke="#1f6fb5" stroke-width="2" transform="rotate(0.0 710.0 700.0)"/>
+<line x1="692.0" y1="716.0" x2="728.0" y2="716.0" stroke="black" stroke-width="1.5" marker-end="url(#a)"/>
+<text x="710.0" y="740.0" text-anchor="middle">18</text>
+<line x1="590" y1="700" x2="650" y2="550" stroke="#1f6fb5" stroke-width="1.5"/>
+<rect x="600.0" y="619.0" width="40" height="12" fill="white" stroke="#1f6fb5" stroke-width="2" transform="rotate(-68.19859051364818 620.0 625.0)"/>
+<line x1="598.4593407714619" y1="635.770329614269" x2="611.8294051202097" y2="602.3451687423997" stroke="black" stroke-width="1.5" marker-end="url(#a)"/>
+<text x="588.4317925099011" y="618.3727170039605" text-anchor="middle">17</text>
+<line x1="258" y1="550" x2="290" y2="550" stroke="#3a7d2c" stroke-width="1.5"/><circle cx="290" cy="550" r="17" fill="white" stroke="#3a7d2c" stroke-width="2"/><text x="290" y="556" text-anchor="middle" font-family="Arial" font-weight="bold">- +</text><text x="290" y="592" text-anchor="middle" font-style="italic">T_o</text>
+<g transform="rotate(90 258 550)"><line x1="249" y1="550" x2="267" y2="550" stroke="#3a7d2c" stroke-width="2"/><line x1="250" y1="550" x2="246" y2="555" stroke="#3a7d2c"/><line x1="256" y1="550" x2="252" y2="555" stroke="#3a7d2c"/><line x1="262" y1="550" x2="258" y2="555" stroke="#3a7d2c"/><line x1="268" y1="550" x2="264" y2="555" stroke="#3a7d2c"/></g>
+<line x1="307" y1="550" x2="470" y2="550" stroke="#3a7d2c" stroke-width="1.5"/>
+<rect x="368.5" y="544.0" width="40" height="12" fill="white" stroke="#3a7d2c" stroke-width="2" transform="rotate(0.0 388.5 550.0)"/>
+<line x1="370.5" y1="566.0" x2="406.5" y2="566.0" stroke="black" stroke-width="1.5" marker-end="url(#a)"/>
+<text x="388.5" y="590.0" text-anchor="middle">20</text>
+<line x1="470" y1="550" x2="650" y2="550" stroke="#3a7d2c" stroke-width="1.5"/>
+<rect x="540.0" y="544.0" width="40" height="12" fill="white" stroke="#3a7d2c" stroke-width="2" transform="rotate(0.0 560.0 550.0)"/>
+<line x1="542.0" y1="566.0" x2="578.0" y2="566.0" stroke="black" stroke-width="1.5" marker-end="url(#a)"/>
+<text x="560.0" y="590.0" text-anchor="middle">21</text>
+<line x1="650" y1="550" x2="830" y2="700" stroke="#1f6fb5" stroke-width="1.5"/>
+<rect x="720.0" y="619.0" width="40" height="12" fill="white" stroke="#1f6fb5" stroke-width="2" transform="rotate(39.80557109226519 740.0 625.0)"/>
+<line x1="736.4149673618789" y1="601.1851403324813" x2="764.0709334273844" y2="624.2317787204026" stroke="black" stroke-width="1.5" marker-end="url(#a)"/>
+<text x="761.7662695885923" y="604.8804764936892" text-anchor="middle">19</text>
+<line x1="470" y1="550" x2="470" y2="512" stroke="#3a7d2c" stroke-width="1.5"/><rect x="460" y="510" width="20" height="4" fill="#3a7d2c"/><rect x="460" y="502" width="20" height="4" fill="#3a7d2c"/><line x1="470" y1="504" x2="470" y2="478" stroke="#3a7d2c" stroke-width="1.5"/>
+<g transform="rotate(180 470 478)"><line x1="461" y1="478" x2="479" y2="478" stroke="#3a7d2c" stroke-width="2"/><line x1="462" y1="478" x2="458" y2="483" stroke="#3a7d2c"/><line x1="468" y1="478" x2="464" y2="483" stroke="#3a7d2c"/><line x1="474" y1="478" x2="470" y2="483" stroke="#3a7d2c"/><line x1="480" y1="478" x2="476" y2="483" stroke="#3a7d2c"/></g>
+<line x1="470" y1="550" x2="470" y2="618" stroke="#e09a00" stroke-width="1.5"/><circle cx="470" cy="588" r="17" fill="#ffeb3b" stroke="#e09a00" stroke-width="2"/><line x1="470" y1="601" x2="470" y2="575" stroke="black" stroke-width="1.5" marker-end="url(#a)"/><text x="492" y="616" font-style="italic">Φa,2</text>
+<g transform="rotate(0 470 618)"><line x1="461" y1="618" x2="479" y2="618" stroke="#e09a00" stroke-width="2"/><line x1="462" y1="618" x2="458" y2="623" stroke="#e09a00"/><line x1="468" y1="618" x2="464" y2="623" stroke="#e09a00"/><line x1="474" y1="618" x2="470" y2="623" stroke="#e09a00"/><line x1="480" y1="618" x2="476" y2="623" stroke="#e09a00"/></g>
+<line x1="588" y1="805" x2="620" y2="805" stroke="#7b3fa0" stroke-width="1.5"/><circle cx="620" cy="805" r="17" fill="white" stroke="#7b3fa0" stroke-width="2"/><text x="620" y="811" text-anchor="middle" font-family="Arial" font-weight="bold">- +</text><text x="620" y="847" text-anchor="middle" font-style="italic">T_o</text>
+<g transform="rotate(90 588 805)"><line x1="579" y1="805" x2="597" y2="805" stroke="#7b3fa0" stroke-width="2"/><line x1="580" y1="805" x2="576" y2="810" stroke="#7b3fa0"/><line x1="586" y1="805" x2="582" y2="810" stroke="#7b3fa0"/><line x1="592" y1="805" x2="588" y2="810" stroke="#7b3fa0"/><line x1="598" y1="805" x2="594" y2="810" stroke="#7b3fa0"/></g>
+<line x1="637" y1="805" x2="830" y2="700" stroke="#7b3fa0" stroke-width="1.5"/>
+<rect x="713.5" y="746.5" width="40" height="12" fill="white" stroke="#7b3fa0" stroke-width="2" transform="rotate(-28.548023316346214 733.5 752.5)"/>
+<line x1="725.334819388341" y1="775.1567832133996" x2="756.9578265732948" y2="757.9525565065594" stroke="black" stroke-width="1.5" marker-end="url(#a)"/>
+<text x="749.748436334238" y="788.3661734524565" text-anchor="middle">22</text>
+<line x1="1097" y1="700" x2="1065" y2="700" stroke="#000000" stroke-width="1.5"/><circle cx="1065" cy="700" r="17" fill="white" stroke="#000000" stroke-width="2"/><text x="1065" y="706" text-anchor="middle" font-family="Arial" font-weight="bold">+ -</text><text x="1065" y="742" text-anchor="middle" font-style="italic">T_sp,2</text>
+<g transform="rotate(-90 1097 700)"><line x1="1088" y1="700" x2="1106" y2="700" stroke="#000000" stroke-width="2"/><line x1="1089" y1="700" x2="1085" y2="705" stroke="#000000"/><line x1="1095" y1="700" x2="1091" y2="705" stroke="#000000"/><line x1="1101" y1="700" x2="1097" y2="705" stroke="#000000"/><line x1="1107" y1="700" x2="1103" y2="705" stroke="#000000"/></g>
+<line x1="1048" y1="700" x2="830" y2="700" stroke="#000000" stroke-width="1.5"/>
+<rect x="919.0" y="694.0" width="40" height="12" fill="white" stroke="#000000" stroke-width="2" transform="rotate(180.0 939.0 700.0)"/>
+<line x1="957.0" y1="716.0" x2="921.0" y2="716.0" stroke="black" stroke-width="1.5" marker-end="url(#a)"/>
+<text x="939.0" y="740.0" text-anchor="middle">23</text>
+<text x="860" y="686" font-style="italic">Q̇a,2 in node 14</text>
+<circle cx="190" cy="700" r="3.5" fill="#d62828"/><text x="196" y="690">8</text>
+<circle cx="290" cy="700" r="3.5" fill="#d62828"/><text x="296" y="690">9</text>
+<circle cx="390" cy="700" r="3.5" fill="#d62828"/><text x="396" y="690">10</text>
+<circle cx="490" cy="700" r="3.5" fill="#d62828"/><text x="496" y="690">11</text>
+<circle cx="590" cy="700" r="3.5" fill="#d62828"/><text x="596" y="690">12</text>
+<circle cx="650" cy="550" r="3.5" fill="#1f6fb5"/><text x="656" y="572">13</text>
+<circle cx="470" cy="550" r="3.5" fill="#3a7d2c"/><text x="476" y="572">15</text>
+<circle cx="830" cy="700" r="3.5" fill="#1f6fb5"/><text x="838" y="726">14</text>
+<text x="15" y="835" font-family="Arial" font-size="18" font-weight="bold">Zone 2</text>
+<line x1="830" y1="150" x2="830" y2="425" stroke="#000000" stroke-width="1.5"/>
+<rect x="810.0" y="281.5" width="40" height="12" fill="white" stroke="#000000" stroke-width="2" transform="rotate(90.0 830.0 287.5)"/>
+<line x1="846.0" y1="269.5" x2="846.0" y2="305.5" stroke="black" stroke-width="1.5" marker-end="url(#a)"/>
+<text x="864.0" y="293.5" text-anchor="middle">24</text>
+<line x1="830" y1="425" x2="830" y2="700" stroke="#000000" stroke-width="1.5"/>
+<rect x="810.0" y="556.5" width="40" height="12" fill="white" stroke="#000000" stroke-width="2" transform="rotate(90.0 830.0 562.5)"/>
+<line x1="846.0" y1="544.5" x2="846.0" y2="580.5" stroke="black" stroke-width="1.5" marker-end="url(#a)"/>
+<text x="864.0" y="568.5" text-anchor="middle">25</text>
+<g transform="rotate(-90 830 425)">
+<line x1="830" y1="425" x2="830" y2="463" stroke="#000000" stroke-width="1.5"/><rect x="820" y="461" width="20" height="4" fill="#000000"/><rect x="820" y="469" width="20" height="4" fill="#000000"/><line x1="830" y1="471" x2="830" y2="497" stroke="#000000" stroke-width="1.5"/>
+<g transform="rotate(0 830 497)"><line x1="821" y1="497" x2="839" y2="497" stroke="#000000" stroke-width="2"/><line x1="822" y1="497" x2="818" y2="502" stroke="#000000"/><line x1="828" y1="497" x2="824" y2="502" stroke="#000000"/><line x1="834" y1="497" x2="830" y2="502" stroke="#000000"/><line x1="840" y1="497" x2="836" y2="502" stroke="#000000"/></g>
+</g>
+<circle cx="830" cy="425" r="3.5" fill="#000000"/><text x="800" y="431">16</text>
+<text x="890" y="450" font-family="Arial" font-size="14">interior wall</text>
+<text x="15" y="860" font-family="Arial" font-size="13" fill="#444">Red: wall (0 outer surface, 1 insulation, 2 interface, 3 concrete, 4 inner surface). Green: window (7 glass). Blue: inside (5 inner glass surface, 6 air).</text><text x="15" y="877" font-family="Arial" font-size="13" fill="#444">Purple: ventilation. Black: P-controller and interior wall (16). Zone 2: nodes + 8, branches + 12.</text>
+</svg>

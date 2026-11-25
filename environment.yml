@@ -1,4 +1,4 @@
-# Report Assignments 1–5 (used by MyBinder)
+# Two-zone model (used by MyBinder)
 # the course library dm4bem.py does not run with numpy 2.x / pandas 3.x
 name: eva-ce4ib-report
 channels:
